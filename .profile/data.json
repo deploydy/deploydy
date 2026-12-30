@@ -1,17 +1,17 @@
 {
- "key": "bbecd068",
+ "key": "ce8f570",
  "stars": 1,
- "contributions": 330,
+ "contributions": 347,
  "repos": 6,
  "followers": 0,
  "languages": [
   [
-   "Python",
-   380445
-  ],
-  [
    "HTML",
    287120
+  ],
+  [
+   "Python",
+   270833
   ],
   [
    "CSS",
@@ -105,18 +105,22 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 9,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 4,
   "longest": 5
  },
  "pins": [],
@@ -133,7 +137,7 @@
   {
    "name": "lshell-macos",
    "url": "https://github.com/deploydy/lshell-macos",
-   "text": "",
+   "text": "macOS-inspired SwayFX dotfiles for Arch Linux featuring custom Waybar, Kitty, and Python-based Spotlight & Control Center utilities.",
    "fork": false,
    "stars": 0,
    "language": "Python",
