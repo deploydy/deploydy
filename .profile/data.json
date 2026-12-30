@@ -1,17 +1,17 @@
 {
- "key": "ce8f570",
+ "key": "3bebba5d",
  "stars": 1,
- "contributions": 347,
+ "contributions": 350,
  "repos": 6,
  "followers": 0,
  "languages": [
   [
-   "HTML",
-   287120
+   "Python",
+   380652
   ],
   [
-   "Python",
-   270833
+   "HTML",
+   287120
   ],
   [
    "CSS",
@@ -110,7 +110,7 @@
     "today": false
    },
    {
-    "c": 8,
+    "c": 11,
     "day": 30,
     "today": true
    },
