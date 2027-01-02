@@ -1,21 +1,21 @@
 {
- "key": "8740b41f",
+ "key": "cdb0f69f",
  "stars": 1,
- "contributions": 354,
- "repos": 7,
+ "contributions": 321,
+ "repos": 6,
  "followers": 0,
  "languages": [
-  [
-   "Python",
-   380652
-  ],
   [
    "HTML",
    287120
   ],
   [
+   "Python",
+   264234
+  ],
+  [
    "CSS",
-   31825
+   14483
   ]
  ],
  "days": [
@@ -138,6 +138,15 @@
  "pins": [],
  "all": [
   {
+   "name": "CardsNX-Tahoe",
+   "url": "https://github.com/deploydy/CardsNX-Tahoe",
+   "text": "CardsNX: your games as box-art cards, as your Switch's HOME menu. Discord, the Album, music, News and a companion app.",
+   "fork": true,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
    "name": "lshell",
    "url": "https://github.com/deploydy/lshell",
    "text": "",
@@ -147,27 +156,9 @@
    "topics": []
   },
   {
-   "name": "CardsNX-Tahoe",
-   "url": "https://github.com/deploydy/CardsNX-Tahoe",
-   "text": "CardsNX: your games as box-art cards, as your Switch's HOME menu. Discord, the Album, music, News and a companion app.",
-   "fork": true,
-   "stars": 0,
-   "language": "C++",
-   "topics": []
-  },
-  {
    "name": "lshell-macos",
    "url": "https://github.com/deploydy/lshell-macos",
    "text": "macOS-inspired SwayFX dotfiles for Arch Linux featuring custom Waybar, Kitty, and Python-based Spotlight & Control Center utilities.",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "lshell-play",
-   "url": "https://github.com/deploydy/lshell-play",
-   "text": "",
    "fork": false,
    "stars": 0,
    "language": "Python",
